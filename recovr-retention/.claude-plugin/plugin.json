@@ -10,5 +10,9 @@
   "homepage": "https://retention.recovr.com/mcp",
   "repository": "https://github.com/Recovr-Rehab/recovr-plugins",
   "license": "UNLICENSED",
-  "privacyPolicyUrl": "https://retention.recovr.com/privacy"
+  "privacyPolicyUrl": "https://retention.recovr.com/privacy",
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://retention.recovr.com/mcp",
+  "supportUrl": "https://support.recovr.com",
+  "termsOfServiceUrl": "https://retention.recovr.com/terms"
 }
